@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA | Learn Without Limits</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#080d1b;color:white}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #202b40}
+.logo{font-size:27px;font-weight:800;color:#65a5ff;letter-spacing:2px}
+nav a{color:#cbd5e1;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{padding:85px 8%;text-align:center;background:radial-gradient(ellipse at top,#18366a,#080d1b 70%)}
+.tag{color:#8ab8ff;border:1px solid #31568b;padding:9px 16px;border-radius:30px;display:inline-block;font-size:13px}
+h1{font-size:clamp(38px,7vw,68px);margin:25px 0 15px;line-height:1.1}
+h1 span{color:#69a8ff}
+.hero p{color:#b7c3d6;font-size:17px;line-height:1.7;max-width:650px;margin:auto}
+.actions{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{padding:14px 24px;border-radius:9px;text-decoration:none;font-weight:bold;background:#397ce5;color:white}
+.btn.secondary{background:transparent;border:1px solid #536783}
+section{padding:55px 8%}
+.heading{text-align:center;margin-bottom:32px}
+.heading h2{font-size:30px;margin-bottom:10px}
+.heading p{color:#9baac0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:#111b2e;border:1px solid #24334c;padding:25px;border-radius:15px;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:#5799ff}
+.card .emoji{font-size:32px}
+.card h3{margin:15px 0 9px}
+.card p{color:#aab8ca;line-height:1.6;font-size:14px}
+.languages{text-align:center;background:#101a2d}
+.languages button{margin:7px;padding:11px 18px;border-radius:25px;border:1px solid #46638a;background:#172944;color:white}
+footer{text-align:center;padding:28px;color:#8494aa;border-top:1px solid #24334c;font-size:13px}
+@media(max-width:600px){header{padding:18px 5%}nav a{margin-left:8px;font-size:12px}.hero{padding:65px 6%}section{padding:45px 6%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">NEXORA.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <span class="tag">A NEW WORLD OF LEARNING</span>
+  <h1>Learn Without <span>Limits.</span></h1>
+  <p>One platform. Every subject. Every language. Every learner. Explore knowledge from school to college — completely free.</p>
+  <div class="actions">
+    <a href="#subjects" class="btn">Explore Learning →</a>
+    <a href="#about" class="btn secondary">Discover Nexora</a>
+  </div>
+</div>
+
+<section id="subjects">
+  <div class="heading">
+    <h2>Explore Your World</h2>
+    <p>Knowledge for every interest and every level.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="emoji">🔢</div><h3>Mathematics</h3><p>Build logical thinking and solve problems step by step.</p></div>
+    <div class="card"><div class="emoji">🔬</div><h3>Science</h3><p>Discover the world through experiments and ideas.</p></div>
+    <div class="card"><div class="emoji">🌍</div><h3>Social Studies</h3><p>Explore history, geography and our society.</p></div>
+    <div class="card"><div class="emoji">📖</div><h3>Languages</h3><p>Learn languages and improve communication skills.</p></div>
+    <div class="card"><div class="emoji">💻</div><h3>Computer Science</h3><p>Discover technology, coding and digital skills.</p></div>
+    <div class="card"><div class="emoji">🎓</div><h3>Higher Education</h3><p>Explore learning opportunities beyond school.</p></div>
+  </div>
+</section>
+
+<section class="languages" id="about">
+  <div class="heading">
+    <h2>Learning Has No Language Barrier.</h2>
+    <p>Our vision is to make education accessible to everyone.</p>
+  </div>
+  <button>English</button>
+  <button>हिन्दी</button>
+  <button>অসমীয়া</button>
+  <button>বাংলা</button>
+  <button>More languages coming</button>
+</section>
+
+<footer>
+  <div class="logo">NEXORA.</div>
+  <p style="margin-top:12px">Education belongs to everyone.</p>
+  <p style="margin-top:10px">© 2026 NEXORA. Built for learners everywhere.</p>
+</footer>
+
+</body>
+</html>
